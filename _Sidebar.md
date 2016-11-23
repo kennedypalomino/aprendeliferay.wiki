@@ -4,4 +4,4 @@
 * jueves
 * viernes
 
-[probando](probando)
+[probando](https://github.com/kennedypalomino/aprendeliferay/wiki/PagoProbando)
